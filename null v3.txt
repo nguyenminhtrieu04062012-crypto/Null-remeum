@@ -1,0 +1,60 @@
+--[[ 
+    Script: Null remeum 
+    Key: Null remeum
+]]
+
+local OrionLib = loadstring(game:HttpGet(('https://raw.githubusercontent.com')))()
+local Window = OrionLib:MakeWindow({Name = "Null remeum", HidePremium = false, SaveConfig = true, ConfigFolder = "NullRemeumConfig"})
+
+-- H THNG GET KEY
+local Tab = Window:MakeTab({
+	Name = "H Thng Key",
+	Icon = "rbxassetid://4483345998",
+	PremiumOnly = false
+})
+
+Tab:AddTextbox({
+	Name = "Nhp Key Ti ây",
+	Default = "",
+	TextDisappear = true,
+	Callback = function(Value)
+		_G.KeyInput = Value
+	end	  
+})
+
+Tab:AddButton({
+	Name = "Xác Nhn Key",
+	Callback = function()
+      		if _G.KeyInput == "Null remeum" then
+            		OrionLib:MakeNotification({
+                		Name = "Thành Công!",
+                		Content = "ang ti các chc nng xn...",
+                		Image = "rbxassetid://4483345998",
+                		Time = 5
+            		})
+            		-- TI SCRIPT GC SAU KHI ÚNG KEY
+            		loadstring(game:HttpGet("https://raw.githubusercontent.com/aloaloalo322/sssdas/refs/heads/main/cc"))()
+        	else
+            		OrionLib:MakeNotification({
+                		Name = "Sai Key!",
+                		Content = "Vui lòng kim tra li Key ca bn.",
+                		Image = "rbxassetid://4483345998",
+                		Time = 5
+            		})
+        	end
+  	end    
+})
+
+Tab:AddButton({
+	Name = "Get Key (Copy Link)",
+	Callback = function()
+      		setclipboard("Key là: Null remeum") -- Bn có th thay link Discord/Web vào ây
+      		OrionLib:MakeNotification({
+          		Name = "ã Copy!",
+          		Content = "Key ã c sao chép vào b nh tm.",
+          		Time = 5
+      		})
+  	end    
+})
+
+OrionLib:Init()
